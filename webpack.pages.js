@@ -129,6 +129,9 @@ module.exports = {
 	'photo-report/party-world-cup.html': {
 		chunks: ['main', 'partyPage', 'galleryImgLightbox', 'langSwapAlbumReport'],
 	},
+	'photo-report/party-vice-city.html': {
+		chunks: ['main', 'partyPage', 'galleryImgLightbox', 'langSwapAlbumReport'],
+	},
 
 	// Ресторан
 	'restaurant/special-offer.html': {
